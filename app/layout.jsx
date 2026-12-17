@@ -6,15 +6,15 @@ export const metadata = {
   metadataBase: new URL("https://www.arrohillagraphics.com"),
 
   title: {
-    default: "AR Graphics | Printing & Digital Services in Bahadurgarh",
-    template: "%s | AR Graphics",
+    default: "AR Rohilla Graphics | Printing & Digital Services in Bahadurgarh",
+    template: "%s | AR Rohilla Graphics",
   },
 
   description:
-    "AR Graphics provides Printing, Flex Printing, Visiting Cards, Online Forms, Passport Photos, Lamination, PAN Card, Aadhaar Services, Bill Payments, Money Transfer and Digital Services in Bahadurgarh, Haryana.",
+    "AR Rohilla Graphics provides Printing, Flex Printing, Visiting Cards, Online Forms, Passport Photos, Lamination, PAN Card, Aadhaar Services, Bill Payments, Money Transfer and Digital Services in Bahadurgarh, Haryana.",
 
   keywords:
-    "AR Graphics, Printing Shop Bahadurgarh, Digital Printing, Flex Printing, Visiting Cards, Passport Photo, Online Forms, PAN Card, Aadhaar Services, Money Transfer, Bill Payment, Lamination, Color Print, Black and White Print, CSC Center, Graphics Design, Bahadurgarh, Jhajjar, Haryana",
+    "AR Rohilla Graphics, Printing Shop Bahadurgarh, Digital Printing, Flex Printing, Visiting Cards, Passport Photo, Online Forms, PAN Card, Aadhaar Services, Money Transfer, Bill Payment, Lamination, Color Print, Black and White Print, CSC Center, Graphics Design, Bahadurgarh, Jhajjar, Haryana",
 
   alternates: {
     canonical: "https://www.arrohillagraphics.com",
@@ -25,14 +25,14 @@ export const metadata = {
     description:
       "Printing, Flex Printing, Visiting Cards, Online Forms, Passport Photos, PAN Card, Aadhaar Services and Digital Services in Bahadurgarh.",
     url: "https://www.arrohillagraphics.com",
-    siteName: "AR Graphics",
+    siteName: "AR Rohilla Graphics",
     locale: "en_IN",
     type: "website",
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "AR Graphics | Printing & Digital Services",
+    title: "AR Rohilla Graphics | Printing & Digital Services",
     description:
       "Printing, Flex Printing, Visiting Cards, Online Forms, Passport Photos and Digital Services in Bahadurgarh.",
   },
